@@ -27,8 +27,8 @@
       "lower": "solid",
       "upper": "solid"
     },
-    "explode": 1,
-    "section": false,
+    "explode": 0,
+    "section": true,
     "sectionPosition": 0.5,
     "standardView": null
   }
